@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenttrace"
+version = "0.1.0"
+description = "Framework-agnostic tracer and replay UI for multi-agent LLM sessions"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=0.1.0"]
+dev = ["pytest"]
+
+[project.scripts]
+agenttrace-view = "agenttrace.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agenttrace*"]
+
+[tool.setuptools.package-data]
+agenttrace = ["_viewer_index.html"]

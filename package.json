@@ -1,0 +1,15 @@
+{
+  "name": "agenttrace-viewer-dev",
+  "private": true,
+  "description": "Dev-only tooling for viewer/index.html — the viewer itself ships as a single dependency-free file and needs none of this at runtime.",
+  "scripts": {
+    "test:engine": "node viewer/engine.test.js",
+    "test:smoke": "node smoke_test.js",
+    "test:cli-e2e": "node cli_e2e_test.js",
+    "test": "npm run test:engine && npm run test:smoke && npm run test:cli-e2e",
+    "build": "python3 tools/build_viewer.py"
+  },
+  "devDependencies": {
+    "jsdom": "^30.0.0"
+  }
+}

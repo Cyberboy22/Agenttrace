@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+node_modules/
+.venv/
+venv/
+
+# example/scratch trace output — trace_demo.jsonl and trace_crash_demo.jsonl
+# are checked-in fixtures (the viewer's built-in samples are generated from
+# them), everything else here is regenerable via python examples/*.py
+trace_generic.jsonl
+trace_langchain_smoketest.jsonl
+trace_crewai_smoketest.jsonl
